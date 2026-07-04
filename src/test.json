@@ -1,0 +1,54 @@
+[
+    {
+        "name": "char-name",
+        "type": "string"
+    },
+    {
+        "name": "stats",
+        "type": "section",
+        "data": [
+            {
+                "name": "char",
+                "type": "int"
+            },
+            {
+                "name": "def",
+                "type": "int"
+            },
+            {
+                "name": "int",
+                "type": "int"
+            },
+            {
+                "name": "wis",
+                "type": "int"
+            },
+            {
+                "name": "dex",
+                "type": "int"
+            },
+            {
+                "name": "str",
+                "type": "int"
+            },
+            {
+                "name": "strak",
+                "type": "section",
+                "data": [
+                    {
+                        "name": "strs",
+                        "type": "int"
+                    }
+                ]
+            },
+            {
+                "name": "is_idk_okay_this_is_test_file",
+                "type": "checkbox"
+            }
+        ]
+    },
+    {
+        "name": "hitd",
+        "type": "dice"
+    }
+]

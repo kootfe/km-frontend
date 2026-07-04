@@ -1,0 +1,49 @@
+.sh-b {
+    display: flex;
+    height: 100%;
+    gap: 1em;
+    box-sizing: border-box;
+}
+
+.sh-b-pallete {
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: fit-content;
+    padding: 1em;
+    gap: 10px
+}
+
+.sh-b-pallete > span {
+    color: #0f0f0f;
+    border: 1px solid white;
+    border-radius: 5px;
+    text-align: center;
+    padding: 0.25em 0.5em;
+    background-color: #ffffff50;
+}
+
+.sh-b-pallete > span:hover {
+    background-color: #ffffffff;
+}
+
+.sh-b-builder {
+    flex: 1;
+    border: 1px solid var(--border);
+    padding: 1em;
+}
+
+.sh-b-section-body {
+    min-height: 60px;
+    border: 2px dashed var(--border);
+    padding: 0.5em;
+    margin-top: 0.5em;
+}
+
+.sh-b-section {
+    border: 1px solid var(--border);
+    padding: 0.5em;
+    margin: 0.25em 0;
+    background: #ffffff10;
+}
